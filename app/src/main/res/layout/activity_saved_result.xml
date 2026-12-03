@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F0E8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Saved Result"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#345C46" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your latest daily progress"
+            android:textSize="14sp"
+            android:textColor="#668873"
+            android:layout_marginTop="6dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Completion Score"
+                android:textStyle="bold"
+                android:textColor="#345C46"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/txtSavedScore"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="--%"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#668873"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/txtSavedCompleted"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 of 0 completed"
+                android:textColor="#345C46"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Consistency Level"
+                android:textStyle="bold"
+                android:textColor="#345C46"
+                android:layout_marginTop="20dp" />
+
+            <TextView
+                android:id="@+id/txtSavedConsistency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Not available"
+                android:textColor="#668873"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Remaining Workload"
+                android:textStyle="bold"
+                android:textColor="#345C46"
+                android:layout_marginTop="20dp" />
+
+            <TextView
+                android:id="@+id/txtSavedWorkload"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 minutes"
+                android:textColor="#668873"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Recommended Habit"
+                android:textStyle="bold"
+                android:textColor="#345C46"
+                android:layout_marginTop="20dp" />
+
+            <TextView
+                android:id="@+id/txtSavedRecommendation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No recommendation"
+                android:textColor="#668873"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:id="@+id/txtSavedDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Date: Not available"
+                android:textSize="12sp"
+                android:textColor="#888888"
+                android:layout_marginTop="20dp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnRetrieveResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Retrieve Latest Result"
+            android:backgroundTint="#668873"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnShareResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share Result"
+            android:backgroundTint="#345C46"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+</ScrollView>
